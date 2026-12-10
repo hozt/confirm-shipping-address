@@ -1,0 +1,7 @@
+# Local agent/editor settings and review notes
+/.claude/
+/.code-review/
+
+# OS / build artifacts
+.DS_Store
+*.zip

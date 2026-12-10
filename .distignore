@@ -1,0 +1,15 @@
+# Files and folders excluded from the distributable plugin build
+# (honored by `wp dist-archive` and deploy tools that read .distignore).
+
+# Scenario tests: WP-CLI only, never for a live store.
+/tests
+
+# Local review notes and editor/agent settings.
+/.code-review
+/.claude
+/.distignore
+
+# Repository-only files.
+/.git
+/.gitignore
+/README.md

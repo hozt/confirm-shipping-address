@@ -1,0 +1,307 @@
+/**
+ * Confirm Shipping Address — Frontend Styles
+ */
+
+/* -------------------------------------------------------------------------
+   Modal overlay
+   ------------------------------------------------------------------------- */
+
+body.csa-modal-active {
+	overflow: hidden;
+}
+
+.csa-modal-overlay {
+	display: none;
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.55);
+	z-index: 99999;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+	box-sizing: border-box;
+}
+
+.csa-modal-overlay.csa-modal-open {
+	display: flex;
+}
+
+.csa-modal {
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 8px 40px rgba(0, 0, 0, 0.22);
+	width: 100%;
+	max-width: 480px;
+	max-height: 90vh;
+	overflow-y: auto;
+	position: relative;
+	padding: 36px 32px 28px;
+	box-sizing: border-box;
+	animation: csaModalIn 0.2s ease;
+}
+
+@keyframes csaModalIn {
+	from { opacity: 0; transform: translateY(-14px) scale(0.98); }
+	to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.csa-modal-close {
+	position: absolute;
+	top: 12px;
+	right: 14px;
+	background: none;
+	border: none;
+	font-size: 22px;
+	line-height: 1;
+	color: #999;
+	cursor: pointer;
+	padding: 4px 8px;
+	border-radius: 4px;
+	transition: color 0.1s, background 0.1s;
+}
+
+.csa-modal-close:hover {
+	color: #333;
+	background: #f0f0f0;
+}
+
+/* -------------------------------------------------------------------------
+   Modal header
+   ------------------------------------------------------------------------- */
+
+.csa-modal-header {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	margin: 0 0 12px;
+}
+
+.csa-modal-icon {
+	font-size: 22px;
+	line-height: 1.2;
+	flex-shrink: 0;
+	color: #d63638;
+}
+
+.csa-modal-title {
+	margin: 0;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.3;
+	color: #1a1a1a;
+}
+
+.csa-modal-intro {
+	margin: 0 0 20px;
+	color: #555;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+/* -------------------------------------------------------------------------
+   Address display panel
+   ------------------------------------------------------------------------- */
+
+.csa-address-display {
+	background: #f8f8f8;
+	border: 1px solid #e0e0e0;
+	border-radius: 6px;
+	padding: 16px 20px;
+	margin: 0 0 24px;
+}
+
+.csa-address-display address {
+	font-style: normal;
+	font-size: 15px;
+	line-height: 1.7;
+	color: #222;
+	margin: 0;
+}
+
+/* -------------------------------------------------------------------------
+   Panel action buttons
+   ------------------------------------------------------------------------- */
+
+.csa-panel-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin: 0 0 16px;
+}
+
+.csa-btn {
+	display: block;
+	width: 100%;
+	padding: 12px 20px;
+	font-size: 15px;
+	font-weight: 600;
+	border-radius: 6px;
+	cursor: pointer;
+	border: 2px solid transparent;
+	text-align: center;
+	transition: background 0.15s, border-color 0.15s, color 0.15s;
+	line-height: 1.3;
+}
+
+.csa-btn-primary {
+	background: #2c6e34;
+	color: #fff;
+	border-color: #2c6e34;
+}
+
+.csa-btn-primary:hover,
+.csa-btn-primary:focus {
+	background: #235628;
+	border-color: #235628;
+	color: #fff;
+}
+
+.csa-btn-secondary {
+	background: #fff;
+	color: #333;
+	border-color: #ccc;
+}
+
+.csa-btn-secondary:hover,
+.csa-btn-secondary:focus {
+	background: #f5f5f5;
+	border-color: #999;
+}
+
+.csa-btn:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.csa-flag-link {
+	text-align: center;
+	margin: 0;
+}
+
+.csa-btn-flag {
+	color: #888;
+	font-size: 13px;
+	text-decoration: underline;
+	cursor: pointer;
+	background: none;
+	border: none;
+	padding: 0;
+}
+
+.csa-btn-flag:hover {
+	color: #d63638;
+}
+
+/* -------------------------------------------------------------------------
+   Edit panel form fields
+   ------------------------------------------------------------------------- */
+
+.csa-field {
+	margin: 0 0 14px;
+}
+
+.csa-field label {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	margin: 0 0 4px;
+	color: #333;
+}
+
+.csa-required {
+	color: #d63638;
+	margin-left: 2px;
+}
+
+.csa-input {
+	display: block;
+	width: 100%;
+	padding: 9px 12px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #222;
+	background: #fff;
+	box-sizing: border-box;
+	transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.csa-input:focus {
+	outline: none;
+	border-color: #2271b1;
+	box-shadow: 0 0 0 2px rgba(34, 113, 177, 0.15);
+}
+
+.csa-input.csa-input-error {
+	border-color: #d63638;
+}
+
+/* -------------------------------------------------------------------------
+   Messages
+   ------------------------------------------------------------------------- */
+
+.csa-form-message {
+	padding: 10px 14px;
+	border-radius: 5px;
+	margin-bottom: 16px;
+	font-size: 14px;
+}
+
+.csa-form-message--error {
+	background: #fcf0f1;
+	border: 1px solid #d63638;
+	color: #b32d2e;
+}
+
+.csa-form-message--success {
+	background: #edfaef;
+	border: 1px solid #1e7e34;
+	color: #155724;
+}
+
+/* -------------------------------------------------------------------------
+   Confirmed state
+   ------------------------------------------------------------------------- */
+
+.csa-confirmed-message {
+	text-align: center;
+	padding: 32px 16px;
+	color: #1e7e34;
+}
+
+.csa-confirmed-icon {
+	display: block;
+	font-size: 48px;
+	margin-bottom: 12px;
+}
+
+.csa-confirmed-message strong {
+	display: block;
+	font-size: 18px;
+}
+
+/* -------------------------------------------------------------------------
+   Standalone confirmation page (shortcode)
+   ------------------------------------------------------------------------- */
+
+.csa-confirmation-wrap {
+	max-width: 560px;
+	margin: 0 auto;
+}
+
+.csa-error {
+	background: #fcf0f1;
+	border: 1px solid #d63638;
+	border-radius: 5px;
+	padding: 12px 16px;
+	color: #b32d2e;
+}
+
+.csa-success {
+	background: #edfaef;
+	border: 1px solid #1e7e34;
+	border-radius: 5px;
+	padding: 12px 16px;
+	color: #155724;
+}
