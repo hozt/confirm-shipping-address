@@ -3,7 +3,7 @@
  * Plugin Name: Confirm Shipping Address
  * Plugin URI: https://hozt.com
  * Description: Flags WooCommerce orders paid via Google Pay / Apple Pay / PayPal Express Checkout for shipping-address confirmation, highlights unverified addresses in admin and customer-facing views, and lets customers confirm or flag their address post-purchase.
- * Version: 1.3.1
+ * Version: 1.3.2
  * Author: Jeffrey Haug
  * Author URI: https://hozt.com
  * Text Domain: confirm-shipping-address
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CSA_VERSION', '1.3.1' );
+define( 'CSA_VERSION', '1.3.2' );
 define( 'CSA_PLUGIN_FILE', __FILE__ );
 define( 'CSA_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CSA_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

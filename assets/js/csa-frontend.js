@@ -108,6 +108,10 @@
 			closeModal();
 			if ( response.data && response.data.redirect ) {
 				window.location.href = response.data.redirect;
+			} else if ( $overlay.length ) {
+				// Order page (modal): reload so the order details show the
+				// confirmed or updated address and the notice goes away.
+				window.location.reload();
 			}
 		}, 2000 );
 	}

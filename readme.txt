@@ -4,7 +4,7 @@ Tags: woocommerce, shipping, address, google pay, apple pay, paypal, express che
 Requires at least: 6.0
 Tested up to: 6.5
 Requires PHP: 8.0
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 WC requires at least: 8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -81,6 +81,9 @@ No. The plugin only writes its own meta keys to orders. It never writes gateway,
 4. Settings page under WooCommerce → Settings.
 
 == Changelog ==
+
+= 1.3.2 =
+* The order page now reloads after the customer confirms or updates their address in the pop-up, so it shows the current address and the notice disappears.
 
 = 1.3.1 =
 * Fixed: with "Confirm All Orders" already on, the first order after updating could be skipped. The enable time is now recorded when the plugin loads.
